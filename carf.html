@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CARF self-certification | Venox</title>
+  <meta name="description" content="Tax residence self-certification for Venox clients under South Africa's Crypto-Asset Reporting Framework (CARF) Regulations.">
+  <link rel="canonical" href="https://venox.io/carf.html">
+  <meta property="og:title" content="CARF self-certification | Venox">
+  <meta property="og:description" content="Tax residence self-certification for Venox clients under South Africa's Crypto-Asset Reporting Framework (CARF) Regulations.">
+  <meta property="og:url" content="https://venox.io/carf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://venox.io/images/og-image.jpg">
+  <meta name="theme-color" content="#16141f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon.ico" sizes="any">
+  <link rel="preload" href="/assets/fonts/euclid-circular-b-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Venox home">
+        <img class="brand-mark" src="/assets/img/venox-mark.svg" alt="" width="30" height="26">
+        <span class="brand-word">VENOX</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#services">Services</a>
+        <a href="/#protection">How we protect clients</a>
+        <a href="/compliance.html">Compliance</a>
+        <a class="btn btn-primary" href="/contact.html">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Compliance</span>
+        <h1>CARF self-certification</h1>
+        <p class="lead">Under South Africa's Crypto-Asset Reporting Framework (CARF) Regulations, we must hold a valid tax residence self-certification for every client. This form takes about ten minutes.</p>
+      </div>
+    </section>
+
+    <div class="wrap-narrow prose" style="padding-bottom:40px">
+      <h2>Why we're asking</h2>
+      <p>Inves Capital (Pty) Ltd is a crypto asset service provider, and Venox IO (Pty) Ltd is its proposed juristic representative. Under the CARF Regulations, Inves Capital must collect tax residence information from each client and report it to the South African Revenue Service (SARS). SARS may share that information with the tax authorities of other countries where you are tax resident.</p>
+      <div class="note">
+        <p><strong>When it's due.</strong> Clients whose relationship with Venox began on or after 1 March 2026 must certify before their first transaction. Clients whose relationship existed on 28 February 2026 must certify by 28 February 2027.</p>
+        <p>If a required self-certification isn't held, the CARF Regulations require us to suspend transactions until we receive it.</p>
+      </div>
+      <p>We can't give tax advice. If you're unsure of your tax residence or classification, please speak to a tax advisor. You can also find guidance on the <a href="https://www.sars.gov.za" rel="noopener">SARS website</a>.</p>
+    </div>
+
+    <div class="wrap-narrow" style="padding-bottom:96px">
+      <form class="form js-ajax-form" id="carf-form" action="https://formspree.io/f/xrgyorld" method="POST">
+        <input type="hidden" name="_subject" value="Venox CARF self-certification">
+        <input type="hidden" name="form" value="carf">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <!-- 1. Account holder type -->
+        <fieldset>
+          <legend>1. Account holder</legend>
+          <p class="hint">Is the Venox account held by an individual, or by a company, trust or other entity?</p>
+          <div class="choice-group">
+            <label class="choice choice-card"><input type="radio" name="holder_type" value="Individual" required> <span><strong>An individual</strong><br><span class="opt">A natural person, including a sole proprietor</span></span></label>
+            <label class="choice choice-card"><input type="radio" name="holder_type" value="Entity"> <span><strong>An entity</strong><br><span class="opt">A company, close corporation, trust, partnership, foundation or similar</span></span></label>
+          </div>
+          <div class="row" style="margin-top:22px">
+            <div class="field">
+              <label for="account_email">Email address on your Venox account</label>
+              <input id="account_email" name="account_email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="existing_relationship">Did your relationship with Venox begin on or before 28 February 2026?</label>
+              <select id="existing_relationship" name="existing_relationship" required>
+                <option value="">Select one</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- 2a. Individual details -->
+        <fieldset data-show-when="holder_type=Individual">
+          <legend>2. Your details</legend>
+          <div class="row row-3">
+            <div class="field"><label for="ind_first_name">First name</label><input id="ind_first_name" name="individual_first_name" type="text" autocomplete="given-name" required></div>
+            <div class="field"><label for="ind_middle_names">Middle names <span class="opt">(optional)</span></label><input id="ind_middle_names" name="individual_middle_names" type="text" autocomplete="additional-name"></div>
+            <div class="field"><label for="ind_last_name">Surname</label><input id="ind_last_name" name="individual_surname" type="text" autocomplete="family-name" required></div>
+          </div>
+          <div class="row row-3">
+            <div class="field"><label for="ind_dob">Date of birth</label><input id="ind_dob" name="individual_date_of_birth" type="date" autocomplete="bday" required></div>
+            <div class="field"><label for="ind_pob_city">Place of birth (town or city)</label><input id="ind_pob_city" name="individual_birth_city" type="text" required></div>
+            <div class="field"><label for="ind_pob_country">Country of birth</label><input id="ind_pob_country" name="individual_birth_country" type="text" required></div>
+          </div>
+          <div class="row">
+            <div class="field full"><label for="ind_address">Current residential address</label><textarea id="ind_address" name="individual_residential_address" autocomplete="street-address" style="min-height:90px" required></textarea></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="ind_address_country">Country of residential address</label><input id="ind_address_country" name="individual_address_country" type="text" autocomplete="country-name" required></div>
+            <div class="field"><label for="ind_id_number">ID or passport number</label><input id="ind_id_number" name="individual_id_number" type="text" required></div>
+          </div>
+        </fieldset>
+
+        <!-- 2b. Entity details -->
+        <fieldset data-show-when="holder_type=Entity">
+          <legend>2. Entity details</legend>
+          <div class="row">
+            <div class="field"><label for="ent_name">Legal name</label><input id="ent_name" name="entity_legal_name" type="text" autocomplete="organization" required></div>
+            <div class="field"><label for="ent_trading">Trading name <span class="opt">(optional)</span></label><input id="ent_trading" name="entity_trading_name" type="text"></div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ent_type">Entity type</label>
+              <select id="ent_type" name="entity_type" required>
+                <option value="">Select one</option>
+                <option>Private company</option>
+                <option>Public company</option>
+                <option>Close corporation</option>
+                <option>Trust</option>
+                <option>Partnership</option>
+                <option>Foundation</option>
+                <option>Non-profit organisation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label for="ent_reg">Registration number</label><input id="ent_reg" name="entity_registration_number" type="text" required></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="ent_country">Country of incorporation or organisation</label><input id="ent_country" name="entity_country_of_incorporation" type="text" required></div>
+            <div class="field"><label for="ent_address_country">Country of registered address</label><input id="ent_address_country" name="entity_address_country" type="text" required></div>
+          </div>
+          <div class="row">
+            <div class="field full"><label for="ent_address">Registered address</label><textarea id="ent_address" name="entity_registered_address" style="min-height:90px" required></textarea></div>
+          </div>
+        </fieldset>
+
+        <!-- 3. Tax residence -->
+        <fieldset data-show-when="holder_type=*">
+          <legend>3. Tax residence</legend>
+          <p class="hint">List every country where the account holder is resident for tax purposes, with the tax identification number (TIN) for each. For South Africa, the TIN is the income tax reference number.</p>
+          <div class="repeat" data-repeat="tax">
+            <div class="repeat-item">
+              <h4>Tax residence 1</h4>
+              <div class="row">
+                <div class="field"><label for="tax_1_country">Country</label><input id="tax_1_country" name="tax_residence_1_country" type="text" required></div>
+                <div class="field"><label for="tax_1_tin">Tax identification number</label><input id="tax_1_tin" name="tax_residence_1_tin" type="text"></div>
+              </div>
+              <div class="row">
+                <div class="field full">
+                  <label for="tax_1_no_tin">If no TIN is available, why? <span class="opt">(only if no TIN)</span></label>
+                  <select id="tax_1_no_tin" name="tax_residence_1_no_tin_reason">
+                    <option value="">Not applicable, TIN provided</option>
+                    <option>The country does not issue TINs to its residents</option>
+                    <option>The account holder has not been issued a TIN yet</option>
+                    <option>The country does not require the TIN to be disclosed</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="btn-add" type="button" data-add="tax">Add another country</button>
+          <template data-template="tax">
+            <div class="repeat-item">
+              <h4>Tax residence __n__</h4>
+              <button class="repeat-remove" type="button" data-remove>Remove</button>
+              <div class="row">
+                <div class="field"><label for="tax___n___country">Country</label><input id="tax___n___country" name="tax_residence___n___country" type="text" required></div>
+                <div class="field"><label for="tax___n___tin">Tax identification number</label><input id="tax___n___tin" name="tax_residence___n___tin" type="text"></div>
+              </div>
+              <div class="row">
+                <div class="field full">
+                  <label for="tax___n___no_tin">If no TIN is available, why? <span class="opt">(only if no TIN)</span></label>
+                  <select id="tax___n___no_tin" name="tax_residence___n___no_tin_reason">
+                    <option value="">Not applicable, TIN provided</option>
+                    <option>The country does not issue TINs to its residents</option>
+                    <option>The account holder has not been issued a TIN yet</option>
+                    <option>The country does not require the TIN to be disclosed</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </template>
+        </fieldset>
+
+        <!-- 4. Entity classification -->
+        <fieldset data-show-when="holder_type=Entity">
+          <legend>4. Entity classification</legend>
+          <p class="hint">Choose the one category that applies to the entity under the CARF Regulations.</p>
+          <div class="choice-group">
+            <label class="choice choice-card"><input type="radio" name="entity_classification" value="Excluded Person" required> <span><strong>Excluded Person</strong><br><span class="opt">For example, a listed company or its related entity, a governmental entity, an international organisation, a central bank or a financial institution</span></span></label>
+            <label class="choice choice-card"><input type="radio" name="entity_classification" value="Active Entity"> <span><strong>Active Entity</strong><br><span class="opt">For example, a trading company whose income and assets are mainly not passive, a holding company of an operating group, or a non-profit</span></span></label>
+            <label class="choice choice-card"><input type="radio" name="entity_classification" value="Neither"> <span><strong>Neither</strong><br><span class="opt">For example, most investment holding companies and trusts. You'll be asked for the entity's controlling persons.</span></span></label>
+          </div>
+
+          <div data-show-when="entity_classification=Excluded Person" style="margin-top:22px">
+            <div class="row">
+              <div class="field full">
+                <label for="excluded_basis">Basis for Excluded Person status</label>
+                <select id="excluded_basis" name="excluded_person_basis" required>
+                  <option value="">Select one</option>
+                  <option>Entity whose stock is regularly traded on an established securities market</option>
+                  <option>Related entity of an entity whose stock is regularly traded on an established securities market</option>
+                  <option>Governmental entity</option>
+                  <option>International organisation</option>
+                  <option>Central bank</option>
+                  <option>Financial institution (other than an investment entity managed by another financial institution)</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="listed_entity">Name of the listed entity <span class="opt">(listed or related entities only)</span></label><input id="listed_entity" name="excluded_listed_entity_name" type="text"></div>
+              <div class="field"><label for="securities_market">Securities market where it is traded <span class="opt">(listed or related entities only)</span></label><input id="securities_market" name="excluded_securities_market" type="text"></div>
+            </div>
+          </div>
+
+          <div data-show-when="entity_classification=Active Entity" style="margin-top:22px">
+            <div class="row">
+              <div class="field full">
+                <label for="active_basis">Basis for Active Entity status</label>
+                <select id="active_basis" name="active_entity_basis" required>
+                  <option value="">Select one</option>
+                  <option>Less than 50% of gross income is passive income, and less than 50% of assets produce passive income</option>
+                  <option>Holding company of subsidiaries that carry on a trade or business other than that of a financial institution</option>
+                  <option>Start-up entity not yet operating a business, within 24 months of organisation</option>
+                  <option>Entity in liquidation or emerging from bankruptcy</option>
+                  <option>Treasury or financing centre of a non-financial group</option>
+                  <option>Non-profit organisation meeting the CARF requirements</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- 5. Controlling persons -->
+        <fieldset data-show-when="entity_classification=Neither">
+          <legend>5. Controlling persons</legend>
+          <p class="hint">List each natural person who controls the entity. For a company, that's anyone who owns or controls 25% or more, or exercises control by other means. If nobody does, list the senior managing official. For a trust, list the founder, each trustee, any protector, each beneficiary, and anyone else who exercises effective control.</p>
+          <div class="repeat" data-repeat="cp">
+            <div class="repeat-item">
+              <h4>Controlling person 1</h4>
+              <div class="row">
+                <div class="field"><label for="cp_1_name">Full name</label><input id="cp_1_name" name="controlling_person_1_full_name" type="text" required></div>
+                <div class="field"><label for="cp_1_dob">Date of birth</label><input id="cp_1_dob" name="controlling_person_1_date_of_birth" type="date" required></div>
+              </div>
+              <div class="row">
+                <div class="field"><label for="cp_1_pob">Place and country of birth</label><input id="cp_1_pob" name="controlling_person_1_place_of_birth" type="text" required></div>
+                <div class="field">
+                  <label for="cp_1_role">Type of control</label>
+                  <select id="cp_1_role" name="controlling_person_1_type" required>
+                    <option value="">Select one</option>
+                    <option>Control by ownership</option>
+                    <option>Control by other means</option>
+                    <option>Senior managing official</option>
+                    <option>Trust: founder or settlor</option>
+                    <option>Trust: trustee</option>
+                    <option>Trust: protector</option>
+                    <option>Trust: beneficiary</option>
+                    <option>Trust: other</option>
+                    <option>Legal arrangement other than a trust</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field full"><label for="cp_1_address">Residential address</label><textarea id="cp_1_address" name="controlling_person_1_residential_address" style="min-height:80px" required></textarea></div>
+              </div>
+              <div class="row">
+                <div class="field"><label for="cp_1_tax_country">Country of tax residence</label><input id="cp_1_tax_country" name="controlling_person_1_tax_country" type="text" required></div>
+                <div class="field"><label for="cp_1_tin">Tax identification number</label><input id="cp_1_tin" name="controlling_person_1_tin" type="text"></div>
+              </div>
+              <div class="row">
+                <div class="field full"><label for="cp_1_other_tax">Any other countries of tax residence, with TINs <span class="opt">(optional)</span></label><input id="cp_1_other_tax" name="controlling_person_1_other_tax_residences" type="text"></div>
+              </div>
+            </div>
+          </div>
+          <button class="btn-add" type="button" data-add="cp">Add another controlling person</button>
+          <template data-template="cp">
+            <div class="repeat-item">
+              <h4>Controlling person __n__</h4>
+              <button class="repeat-remove" type="button" data-remove>Remove</button>
+              <div class="row">
+                <div class="field"><label for="cp___n___name">Full name</label><input id="cp___n___name" name="controlling_person___n___full_name" type="text" required></div>
+                <div class="field"><label for="cp___n___dob">Date of birth</label><input id="cp___n___dob" name="controlling_person___n___date_of_birth" type="date" required></div>
+              </div>
+              <div class="row">
+                <div class="field"><label for="cp___n___pob">Place and country of birth</label><input id="cp___n___pob" name="controlling_person___n___place_of_birth" type="text" required></div>
+                <div class="field">
+                  <label for="cp___n___role">Type of control</label>
+                  <select id="cp___n___role" name="controlling_person___n___type" required>
+                    <option value="">Select one</option>
+                    <option>Control by ownership</option>
+                    <option>Control by other means</option>
+                    <option>Senior managing official</option>
+                    <option>Trust: founder or settlor</option>
+                    <option>Trust: trustee</option>
+                    <option>Trust: protector</option>
+                    <option>Trust: beneficiary</option>
+                    <option>Trust: other</option>
+                    <option>Legal arrangement other than a trust</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field full"><label for="cp___n___address">Residential address</label><textarea id="cp___n___address" name="controlling_person___n___residential_address" style="min-height:80px" required></textarea></div>
+              </div>
+              <div class="row">
+                <div class="field"><label for="cp___n___tax_country">Country of tax residence</label><input id="cp___n___tax_country" name="controlling_person___n___tax_country" type="text" required></div>
+                <div class="field"><label for="cp___n___tin">Tax identification number</label><input id="cp___n___tin" name="controlling_person___n___tin" type="text"></div>
+              </div>
+              <div class="row">
+                <div class="field full"><label for="cp___n___other_tax">Any other countries of tax residence, with TINs <span class="opt">(optional)</span></label><input id="cp___n___other_tax" name="controlling_person___n___other_tax_residences" type="text"></div>
+              </div>
+            </div>
+          </template>
+        </fieldset>
+
+        <!-- 6. Declaration -->
+        <fieldset data-show-when="holder_type=*">
+          <legend><span data-section-number>6</span>. Declaration</legend>
+          <div class="row">
+            <div class="field"><label for="decl_name">Full name of person signing</label><input id="decl_name" name="declaration_full_name" type="text" autocomplete="name" required></div>
+            <div class="field">
+              <label for="decl_capacity">Capacity</label>
+              <select id="decl_capacity" name="declaration_capacity" required>
+                <option value="">Select one</option>
+                <option>Account holder</option>
+                <option>Director</option>
+                <option>Trustee</option>
+                <option>Member or partner</option>
+                <option>Authorised signatory</option>
+                <option>Holder of power of attorney</option>
+                <option>Other authorised representative</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="decl_email">Email</label><input id="decl_email" name="declaration_email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="decl_date">Date</label><input id="decl_date" name="declaration_date" type="date" required></div>
+          </div>
+          <div style="margin-top:8px">
+            <label class="choice"><input type="checkbox" name="declaration_true_and_complete" value="Yes" required> <span>I declare that the information in this form is true, correct and complete to the best of my knowledge, and, where I sign on behalf of an entity, that I am authorised to do so.</span></label>
+            <label class="choice"><input type="checkbox" name="declaration_reporting_acknowledged" value="Yes" required> <span>I understand that this information may be reported to the South African Revenue Service and exchanged with the tax authorities of other countries in which the account holder or its controlling persons are tax resident, under the CARF Regulations and international agreements.</span></label>
+            <label class="choice"><input type="checkbox" name="declaration_change_notice" value="Yes" required> <span>I undertake to tell Venox within 30 days of any change in circumstances that makes this self-certification incorrect or incomplete, and to provide an updated self-certification.</span></label>
+          </div>
+          <p class="hint" style="margin:12px 0 0">Inves Capital (Pty) Ltd processes this information under the Protection of Personal Information Act to meet its obligations under the CARF Regulations and the Tax Administration Act. It keeps the information for as long as those laws require. See our <a href="/privacy-policy.html">Privacy Policy</a>.</p>
+        </fieldset>
+
+        <div data-show-when="holder_type=*">
+          <button class="btn btn-dark" type="submit">Submit self-certification</button>
+        </div>
+        <div class="form-status" role="status" aria-live="polite" hidden></div>
+      </form>
+      <p class="hint" style="margin-top:28px">Questions about this form? Email <a href="mailto:compliance@inv.es">compliance@inv.es</a>.</p>
+    </div>
+  </main>
+
+  <aside class="risk" aria-label="Risk warning">
+    <div class="wrap">
+      <p><strong>Risk warning.</strong> Crypto assets are high-risk investments. Their value can rise or fall sharply, including within a day, and you could lose all the money you invest. Past performance does not indicate future results. Client crypto assets are not insured. They are held in pooled wallets by Inves Capital (Pty) Ltd. Crypto assets are not protected by deposit insurance. Nothing on this website is financial, tax or legal advice.</p>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="Venox home">
+            <img class="brand-mark" src="/assets/img/venox-mark.svg" alt="" width="30" height="26">
+            <span class="brand-word">VENOX</span>
+          </a>
+          <address style="margin-top:18px">
+            Venox IO (Pty) Ltd<br>
+            403 Speakers Corner, 31 Parliament Street<br>
+            Cape Town, 8000, South Africa<br>
+            <a href="mailto:compliance@inv.es">compliance@inv.es</a>
+          </address>
+        </div>
+        <div>
+          <h4>Venox</h4>
+          <ul>
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/#protection">How we protect clients</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal and compliance</h4>
+          <ul>
+            <li><a href="/compliance.html">Compliance</a></li>
+            <li><a href="/fais-disclosure.html">Disclosure Notice</a></li>
+            <li><a href="/carf.html">CARF self-certification</a></li>
+            <li><a href="/downloads/Venox-Terms-of-Service.pdf">Terms of Service (PDF)</a></li>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/paia-manual.html">PAIA Manual</a></li>
+            <li><a href="/fais-disclosure.html#complaints">Complaints</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-disclosure">
+        <p>Inves Capital (Pty) Ltd (registration number 2016/437415/07) performs the services for Venox clients. Its application for authorisation as a financial services provider (FSP 53739) is pending with the Financial Sector Conduct Authority. Venox IO (Pty) Ltd (registration number 2021/862628/07) is Inves Capital&rsquo;s proposed juristic representative. Venox IO&rsquo;s own licence application (FSP 54652) is also pending. See our <a href="/fais-disclosure.html">Disclosure Notice</a>. Private client services are offered by invitation only.</p>
+        <p>&copy; 2026 Venox IO (Pty) Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/carf.js" defer></script>
+</body>
+</html>
